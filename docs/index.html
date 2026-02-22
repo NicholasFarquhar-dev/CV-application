@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nicholas Farquhar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
+    <style>
+:root{--bg-primary:#0c0c0c;--bg-secondary:#141414;--bg-elevated:#1a1a1a;--text-primary:#e8e6e3;--text-secondary:#8a8a8a;--text-muted:#5a5a5a;--accent:#b8860b;--border:#252525}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'DM Sans',-apple-system,sans-serif;font-size:15px;font-weight:400;line-height:1.65;color:var(--text-primary);background:var(--bg-primary);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;margin:0}
+.cv-section{padding:3rem 1.5rem;max-width:720px;margin:0 auto}
+.cv-section-title{font-size:.7rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted);margin-bottom:1.25rem;font-family:'DM Sans',sans-serif}
+.cv-section-content{color:var(--text-secondary)}
+.cv-section-content p{margin:0 0 .75rem}
+.cv-section-content p:last-child{margin-bottom:0}
+.cv-hero{padding:4rem 1.5rem 3rem;text-align:center}
+.cv-hero h1{font-size:clamp(2.5rem,6vw,3.5rem);font-weight:400;letter-spacing:.02em;margin-bottom:.5rem}
+.cv-hero-contact{font-size:.9rem;color:var(--text-muted);font-weight:400}
+.cv-hero-contact a{color:var(--text-secondary);text-decoration:none;transition:color .2s ease}
+.cv-hero-contact a:hover{color:var(--accent)}
+.cv-hero-contact span{margin:0 .75rem;color:var(--border)}
+.cv-divider{height:1px;background:var(--border);max-width:720px;margin:0 auto}
+.cv-summary .cv-section-content{font-size:.95rem;line-height:1.75}
+.cv-bullets{list-style:none;padding:0;margin:0}
+.cv-bullets li{position:relative;padding-left:1.25rem;margin-bottom:.5rem}
+.cv-bullets li::before{content:'';position:absolute;left:0;top:.6em;width:3px;height:3px;background:var(--accent);border-radius:50%}
+.cv-block{margin-bottom:1.5rem}
+.cv-block:last-child{margin-bottom:0}
+.cv-block-title{font-family:'DM Sans',sans-serif;font-size:.95rem;font-weight:500;color:var(--text-primary);margin-bottom:.25rem}
+.cv-block-meta{font-size:.8rem;color:var(--text-muted);margin-bottom:.5rem}
+.cv-skills{display:flex;flex-wrap:wrap;gap:.5rem}
+.cv-skill{font-size:.85rem;padding:.35rem .75rem;background:var(--bg-elevated);border:1px solid var(--border);color:var(--text-secondary)}
+.cv-footer{padding:2rem 1.5rem;text-align:center;color:var(--text-muted);font-size:.8rem}
+    </style>
+</head>
+<body>
+<div class="app">
+<section class="cv-hero">
+    <h1>Nicholas Farquhar</h1>
+    <p class="cv-hero-contact">
+        <a href="mailto:nicholasfarquhar17@gmail.com">nicholasfarquhar17@gmail.com</a>
+        <span>|</span>
+        <a href="tel:0763208219">076 320 8219</a>
+        <span>|</span>
+        <a href="https://github.com/NicholasFarquhar-dev" target="_blank" rel="noopener noreferrer">NicholasFarquhar-dev</a>
+    </p>
+</section>
+<div class="cv-divider"></div>
+<section class="cv-section cv-summary">
+    <h2 class="cv-section-title">Summary</h2>
+    <div class="cv-section-content">
+        <p>Aspiring Developer passionate about solving complex problems and building innovative solutions. Hands-on experience in mobile application development, AI integration, and full-stack projects. Proven ability to lead projects and teams, delivering results from ideation to deployment with a focus on efficiency, user experience, and clean, maintainable code. Strong skills in C#, Java, Python, SQL, Unity, cloud platforms, and database management.</p>
+    </div>
+</section>
+<div class="cv-divider"></div>
+<section class="cv-section">
+    <h2 class="cv-section-title">Education</h2>
+    <div class="cv-section-content">
+        <div class="cv-block">
+            <div class="cv-block-title">Bachelor of Computer Science in Application Development</div>
+            <div class="cv-block-meta">IIE MSA (Monash) Gauteng, Ruimsig · Expected Graduation, 2026</div>
+            <div class="cv-block-meta">Cumulative Average of years 1 and 2: 80.6%</div>
+            <p>Object-Oriented Software Development (C#, Java), Data Structures & Algorithmic Problem Solving, Relational Database Design & SQL, Cloud-Based Application Development, Cybersecurity & Secure Systems Design, Network Engineering & Infrastructure Fundamentals, Systems Analysis, Project Management, IT Professional Practice</p>
+        </div>
+    </div>
+</section>
+<div class="cv-divider"></div>
+<section class="cv-section">
+    <h2 class="cv-section-title">Certifications</h2>
+    <div class="cv-section-content">
+        <div class="cv-block">
+            <div class="cv-block-title">PLCnext Basic Training</div>
+            <div class="cv-block-meta">Phoenix Contact</div>
+            <p>PLCnext ecosystem, UI & general usage, hardware configuration, programming with PLCnext Engineer, debugging & reuse, system components, visualization</p>
+        </div>
+        <div class="cv-block">
+            <div class="cv-block-title">Neural Networks & Deep Learning</div>
+            <div class="cv-block-meta">Udemy</div>
+            <p>Foundations of neural networks, forward/backpropagation, optimization, model evaluation, and practical Python implementations</p>
+        </div>
+        <div class="cv-block">
+            <div class="cv-block-title">Software Engineering Foundations</div>
+            <div class="cv-block-meta">Udemy</div>
+            <p>Software development lifecycle, clean code principles, version control, testing, planning, and architectural fundamentals</p>
+        </div>
+    </div>
+</section>
+<div class="cv-divider"></div>
+<section class="cv-section">
+    <h2 class="cv-section-title">Experience</h2>
+    <div class="cv-section-content">
+        <div class="cv-block">
+            <div class="cv-block-title">Independent Contractor – Foreman</div>
+            <div class="cv-block-meta">Family Business · Part-Time (2020 – 2025)</div>
+            <ul class="cv-bullets">
+                <li>Coordinated daily site operations, improving workflow efficiency and maintaining zero safety incidents over five years.</li>
+                <li>Promoted to Foreman, supervising workers, managing project timelines, and ensuring compliance with safety procedures.</li>
+                <li>Assisted in blasting operations, prepared equipment, and enforced safety protocols in high-risk environments.</li>
+                <li>Developed leadership, teamwork, and problem-solving skills in fast-paced, physically demanding conditions.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<div class="cv-divider"></div>
+<section class="cv-section">
+    <h2 class="cv-section-title">Projects</h2>
+    <div class="cv-section-content">
+        <div class="cv-block">
+            <div class="cv-block-title">Foody – AI Recipe Mobile Application</div>
+            <div class="cv-block-meta">2025</div>
+            <p>Designed and developed a mobile application leveraging AI to generate personalized recipes based on user-provided ingredients.</p>
+            <ul class="cv-bullets">
+                <li>Implemented key features including recipe history, ingredient-based search, and social sharing functionality.</li>
+                <li>Integrated DeepSeek API for intelligent recipe generation and optimized data management with Supabase backend.</li>
+                <li>Managed the full development lifecycle: ideation, UI/UX design, coding, testing, deployment, and publication on the Google Play Store.</li>
+                <li>Achieved early adoption with initial users reporting improved recipe discovery and convenience.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+<div class="cv-divider"></div>
+<section class="cv-section">
+    <h2 class="cv-section-title">Skills</h2>
+    <div class="cv-section-content">
+        <div class="cv-skills">
+            <span class="cv-skill">Programming: C#, Java, Python, SQL, HTML/CSS, XML, NOLD, Ladder, Delphi</span>
+            <span class="cv-skill">Technical: Software Engineering, Neural Networks, PLC Development, Game Development, 3D Design, Web Development</span>
+            <span class="cv-skill">Platforms: Visual Studio, Unity, Anaconda (Jupyter), MySQL, SQL Server Management Studio, Oracle SQL, NetBeans, Blender</span>
+            <span class="cv-skill">Tech Stack: C#, Java, Python, SQL, HTML/CSS, Unity, Supabase, Blender, DeepSeek API, TensorFlow</span>
+            <span class="cv-skill">Cloud & DevOps: Azure, AWS, Git/GitHub</span>
+            <span class="cv-skill">Other: SEO, UI/UX Design, Agile/Scrum, Copywriting, Digital design</span>
+        </div>
+    </div>
+</section>
+<footer class="cv-footer">Nicholas Farquhar · Aspiring Developer</footer>
+</div>
+</body>
+</html>
