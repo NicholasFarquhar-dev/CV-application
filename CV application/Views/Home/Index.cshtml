@@ -1,0 +1,115 @@
+@model CV_application.Models.CvViewModel
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<section class="cv-hero">
+    <h1>@Model.Name</h1>
+    <p class="cv-hero-contact">
+        <a href="mailto:@Model.Email">@Model.Email</a>
+        <span>|</span>
+        <a href="tel:@Model.Phone">@Model.Phone</a>
+        <span>|</span>
+        <a href="https://github.com/@Model.GitHub" target="_blank" rel="noopener noreferrer">@Model.GitHub</a>
+    </p>
+</section>
+
+<div class="cv-divider"></div>
+
+<section class="cv-section cv-summary">
+    <h2 class="cv-section-title">Summary</h2>
+    <div class="cv-section-content">
+        <p>@Model.Summary</p>
+    </div>
+</section>
+
+<div class="cv-divider"></div>
+
+<section class="cv-section">
+    <h2 class="cv-section-title">Education</h2>
+    <div class="cv-section-content">
+        <div class="cv-block">
+            <div class="cv-block-title">@Model.Education.Degree</div>
+            <div class="cv-block-meta">@Model.Education.Institution · @Model.Education.Graduation</div>
+            <div class="cv-block-meta">@Model.Education.Average</div>
+            <p>@string.Join(", ", Model.Education.Coursework)</p>
+        </div>
+    </div>
+</section>
+
+<div class="cv-divider"></div>
+
+<section class="cv-section">
+    <h2 class="cv-section-title">Certifications</h2>
+    <div class="cv-section-content">
+        @foreach (var cert in Model.Certifications)
+        {
+            <div class="cv-block">
+                <div class="cv-block-title">@cert.Title</div>
+                <div class="cv-block-meta">@cert.Provider</div>
+                <p>@cert.Description</p>
+            </div>
+        }
+    </div>
+</section>
+
+<div class="cv-divider"></div>
+
+<section class="cv-section">
+    <h2 class="cv-section-title">Experience</h2>
+    <div class="cv-section-content">
+        @foreach (var exp in Model.Experience)
+        {
+            <div class="cv-block">
+                <div class="cv-block-title">@exp.Title</div>
+                <div class="cv-block-meta">@exp.Company · @exp.Period</div>
+                <ul class="cv-bullets">
+                    @foreach (var bullet in exp.Bullets)
+                    {
+                        <li>@bullet</li>
+                    }
+                </ul>
+            </div>
+        }
+    </div>
+</section>
+
+<div class="cv-divider"></div>
+
+<section class="cv-section">
+    <h2 class="cv-section-title">Projects</h2>
+    <div class="cv-section-content">
+        @foreach (var project in Model.Projects)
+        {
+            <div class="cv-block">
+                <div class="cv-block-title">@project.Name</div>
+                <div class="cv-block-meta">@project.Period</div>
+                <p>@project.Description</p>
+                <ul class="cv-bullets">
+                    @foreach (var bullet in project.Bullets)
+                    {
+                        <li>@bullet</li>
+                    }
+                </ul>
+            </div>
+        }
+    </div>
+</section>
+
+<div class="cv-divider"></div>
+
+<section class="cv-section">
+    <h2 class="cv-section-title">Skills</h2>
+    <div class="cv-section-content">
+        <div class="cv-skills">
+            @foreach (var skill in Model.Skills)
+            {
+                <span class="cv-skill">@skill</span>
+            }
+        </div>
+    </div>
+</section>
+
+<footer class="cv-footer">
+    Nicholas Farquhar · Aspiring Developer
+</footer>

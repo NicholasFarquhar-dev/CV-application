@@ -1,0 +1,202 @@
+/* Nicholas Farquhar — CV
+   John Wick + Modern Interior: dark, refined, minimal */
+
+:root {
+    --bg-primary: #0c0c0c;
+    --bg-secondary: #141414;
+    --bg-elevated: #1a1a1a;
+    --text-primary: #e8e6e3;
+    --text-secondary: #8a8a8a;
+    --text-muted: #5a5a5a;
+    --accent: #b8860b;
+    --accent-subtle: rgba(184, 134, 11, 0.15);
+    --border: #252525;
+    --border-light: #1f1f1f;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'DM Sans', -apple-system, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.65;
+    color: var(--text-primary);
+    background: var(--bg-primary);
+    -webkit-font-smoothing: antialiased;
+}
+
+.app {
+    min-height: 100vh;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 500;
+    margin: 0;
+}
+
+/* Section styling */
+.cv-section {
+    padding: 3rem 1.5rem;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.cv-section-title {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.cv-section-content {
+    color: var(--text-secondary);
+}
+
+.cv-section-content p {
+    margin: 0 0 0.75rem;
+}
+
+.cv-section-content p:last-child {
+    margin-bottom: 0;
+}
+
+/* Header / Hero */
+.cv-hero {
+    padding: 4rem 1.5rem 3rem;
+    text-align: center;
+}
+
+.cv-hero h1 {
+    font-size: clamp(2.5rem, 6vw, 3.5rem);
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.5rem;
+}
+
+.cv-hero-contact {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    font-weight: 400;
+}
+
+.cv-hero-contact a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.cv-hero-contact a:hover {
+    color: var(--accent);
+}
+
+.cv-hero-contact span {
+    margin: 0 0.75rem;
+    color: var(--border);
+}
+
+/* Divider */
+.cv-divider {
+    height: 1px;
+    background: var(--border);
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+/* Summary */
+.cv-summary .cv-section-content {
+    font-size: 0.95rem;
+    line-height: 1.75;
+}
+
+/* Bullet lists */
+.cv-bullets {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cv-bullets li {
+    position: relative;
+    padding-left: 1.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.cv-bullets li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.6em;
+    width: 3px;
+    height: 3px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+/* Cards / Blocks */
+.cv-block {
+    margin-bottom: 1.5rem;
+}
+
+.cv-block:last-child {
+    margin-bottom: 0;
+}
+
+.cv-block-title {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 0.25rem;
+}
+
+.cv-block-meta {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+}
+
+/* Skills – compact tags */
+.cv-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.cv-skill {
+    font-size: 0.85rem;
+    padding: 0.35rem 0.75rem;
+    background: var(--bg-elevated);
+    border: 1px solid var(--border);
+    color: var(--text-secondary);
+}
+
+/* Footer */
+.cv-footer {
+    padding: 2rem 1.5rem;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+}
+
+/* Error page */
+.error-page {
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.error-page h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+.error-page h2 { font-size: 1.1rem; font-weight: 400; color: var(--text-secondary); }
+.error-page .text-muted { color: var(--accent); }
